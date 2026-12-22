@@ -29,7 +29,7 @@ Kiroは `mcpServers.aws-mcp` のcommand/args/envへ同じ値を設定する。Cl
 
 ## 再認証の自動化を希望した場合だけ
 
-ログイン時にブラウザーを開くことを説明してから、利用可能な `aws-login-helper` スキルを読む。未導入なら [ログイン補助スキル](https://github.com/AustinF02/aws-agent-skills-ja/tree/main/skills/aws-login-helper) の追加を案内する。単一プロファイル用であり、既存の複数プロファイル構成を無断で置換しない。
+ログイン時にブラウザーを開くことを説明してから、利用可能な `aws-login-helper` スキルを読む。未導入なら [ログイン補助スキル](https://github.com/AustinF02/aws-agent-skills/tree/main/skills/aws-login-helper) の追加を案内する。単一プロファイル用であり、既存の複数プロファイル構成を無断で置換しない。
 
 ## 検証と失敗時
 

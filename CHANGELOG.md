@@ -6,6 +6,7 @@ User-visible changes are recorded here. Unreleased entries describe changes on t
 
 ### Fixed
 
+- Point the Japanese aws-mcp-setup guide to the current login helper skill URL; the old `aws-agent-skills-ja` repository link returned 404.
 - Enforce AWS CLI version and existing console-login profile prerequisites before any helper authentication or MCP startup.
 - Reject SSO, other/mixed authentication, and shared-credentials profile conflicts without changing configuration.
 - Add focused onboarding and troubleshooting guidance in both language editions.
