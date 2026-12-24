@@ -1,5 +1,7 @@
 # AWS Agent Skills
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 **Set up AWS authentication, MCP connections, and Agent Toolkit, and develop AWS backends with behavior-first tests in Codex, Kiro, or Claude Code.**
 
 This skillset helps when you are unsure which configuration to edit, AWS MCP will not connect, or an expired login interrupts your work. It checks your existing setup before making changes and uses your own AWS account. It does not include the author's credentials or machine configuration.
