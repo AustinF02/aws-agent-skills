@@ -60,7 +60,7 @@ In the agent's MCP configuration, set the existing `aws-mcp` command to the dete
 
 Preserve unrelated settings. If the existing server has custom proxy arguments or multiple profiles, ask before replacing it with this single-profile helper.
 
-For startup, allow `startup_timeout_sec = 240` in Codex. For Kiro, confirm the current schema before setting `timeout = 240000`. For Claude Code, check its current `MCP_TIMEOUT` documentation and set the launch environment accordingly. A longer timeout does not bypass authentication.
+For startup, allow `startup_timeout_sec = 240` in Codex. Kiro CLI supports `timeout = 240000` in milliseconds for connection startup; check the installed version and [current configuration schema](https://kiro.dev/docs/mcp/configuration/). Do not assume this field applies to Kiro IDE or substitute `requestTimeout`, which limits tool calls. For Claude Code, check its current `MCP_TIMEOUT` documentation and set the launch environment accordingly. A longer timeout does not bypass authentication.
 
 Report a verified connection only after tools/list succeeds. Distinguish configuration saved, authentication passed, MCP initialized, and use inside the actual app.
 

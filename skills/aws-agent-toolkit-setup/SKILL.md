@@ -19,7 +19,9 @@ At the start, fetch and read the full [official AWS setup.md](https://raw.github
 
 ## Inputs and boundaries
 
-Detect the operating system. Confirm the agent, AWS profile name, workload Region, and whether the user has the new or advanced AWS experience. Do not ask again for information already supplied.
+Detect the operating system. Confirm the agent, AWS profile name, and whether the user has the new or advanced AWS experience. For an existing account, confirm the workload Region. Do not ask again for information already supplied.
+
+If the user has no AWS account, do not guess or configure a Region before sign-up. Account creation requires separate authorization. Follow the current runbook's supported sign-up flow, then confirm the new project's actual home Region before continuing setup.
 
 Do not receive credentials. Authentication stays in the user's browser. Never silently change an existing SSO or static-key profile to another authentication method.
 

@@ -80,6 +80,8 @@ Claude Codeではスキルフォルダを上記へ配置し、新しいセッシ
 
 [aws-events-auth](skills/aws-events-auth/SKILL.md) はAWS Events API・MCP用で、AWS CLIログインやEventBridgeとは別です。Codex・Kiro・Claude Codeの標準OAuth設定を案内します。同梱の代替スクリプトは **macOS Keychain専用**。Windows/Linuxでは利用クライアントが対応するOAuthを使います。
 
+REST APIの公開イベント一覧は認証不要です。MCPサーバーは公開カタログのツールを含む全ツールでBuilder IDログインが必要です。登録制イベントのカタログと個人予定にはイベント登録も必要です。
+
 ```text
 aws-events-authで、自分のAWS Eventsの予定を読めるようにしてください。
 既存の認証を保持し、トークンは端末内だけで管理してください。

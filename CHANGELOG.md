@@ -6,6 +6,9 @@ User-visible changes are recorded here. Unreleased entries describe changes on t
 
 ### Fixed
 
+- Distinguish unauthenticated AWS Events REST listings from MCP tools, which all require sign-in.
+- Defer Agent Toolkit Region selection for users without an AWS account until the new project's home Region is known; keep account creation separately authorized.
+- Distinguish Kiro CLI connection startup timeout from IDE configuration and tool-call timeout.
 - Point the Japanese aws-mcp-setup guide to the current login helper skill URL; the old `aws-agent-skills-ja` repository link returned 404.
 - Enforce AWS CLI version and existing console-login profile prerequisites before any helper authentication or MCP startup.
 - Reject SSO, other/mixed authentication, and shared-credentials profile conflicts without changing configuration.

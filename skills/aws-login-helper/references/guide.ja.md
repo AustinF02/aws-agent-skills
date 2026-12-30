@@ -45,7 +45,7 @@ python3 scripts/aws_mcp_login.py --profile example-dev --region ap-northeast-1 -
 
 利用エージェントのMCP設定で、既存 `aws-mcp` の起動コマンドを「検出したPythonの絶対パス」、引数を「ヘルパーの絶対パス、--profile、選択値、--region、選択値」にする。対象以外の設定は保持する。既存の独自引数・複数アカウント設定がある場合は、単一プロファイルのこのヘルパーへ置換してよいか確認する。
 
-初期化待機はCodexでは `startup_timeout_sec = 240`、Kiroでは現行仕様を確認して `timeout = 240000`。Claude Codeでは現行公式仕様の `MCP_TIMEOUT` を確認して起動環境へ設定する。タイムアウトを伸ばしても認証は省略できない。
+初期化待機はCodexでは `startup_timeout_sec = 240`。Kiro CLIは接続開始の待機をミリ秒の `timeout = 240000` で指定できるが、利用バージョンと[現行の設定仕様](https://kiro.dev/docs/mcp/configuration/)を確認する。Kiro IDEにも同じ項目が適用できると決めつけず、ツール呼び出しを制限する `requestTimeout` で代用しない。Claude Codeでは現行公式仕様の `MCP_TIMEOUT` を確認して起動環境へ設定する。タイムアウトを伸ばしても認証は省略できない。
 
 tools/listまで成功した場合のみ「接続確認済み」と報告する。設定保存、認証成功、MCP起動、各アプリ内での利用を区別する。
 
