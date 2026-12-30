@@ -16,7 +16,7 @@ Bundled CLI diagnostics currently use English; explain them in the user's langua
 
 
 Use AWS Builder ID OAuth for AWS Events, not aws login, IAM keys, or EventBridge.
-Public event listings may need no authentication; registered-event catalogs and personal schedules do.
+Public REST event listings need no authentication; registered-event catalogs and personal schedules do. The [MCP server](https://docs.aws.amazon.com/events/latest/devguide/mcp-server.html) requires sign-in for every tool, including public catalog tools.
 
 ## Inspect and preserve
 

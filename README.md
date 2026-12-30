@@ -102,6 +102,8 @@ No IAM/IaC or real-AWS reference is needed for this example. The skill loads det
 
 [aws-events-auth](skills/aws-events-auth/SKILL.md) is for AWS Events API/MCP, not AWS CLI login or EventBridge. It guides native OAuth setup for Codex, Kiro, and Claude Code. The bundled fallback script supports **macOS Keychain only**; Windows/Linux users use their client's supported OAuth flow.
 
+Public REST event listings need no authentication. The MCP server requires Builder ID sign-in for every tool, including public catalog tools. Registered-event catalogs and personal schedules also require event registration.
+
 ```text
 Use aws-events-auth to set up access to my AWS Events schedule.
 Preserve existing authentication. Keep tokens local.

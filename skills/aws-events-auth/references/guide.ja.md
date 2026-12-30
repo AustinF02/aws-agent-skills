@@ -3,7 +3,7 @@
 # AWS Events認証
 
 AWS EventsにはAWS Builder IDのOAuthを使う。aws login、IAMキー、EventBridgeとは別の認証。
-公開イベント一覧は認証不要の場合があるが、登録制イベントのカタログと個人予定には認証が必要。
+REST APIの公開イベント一覧は認証不要だが、登録制イベントのカタログと個人予定には認証が必要。[MCPサーバー](https://docs.aws.amazon.com/events/latest/devguide/mcp-server.html)は公開カタログのツールを含む全ツールでログインが必要。
 
 ## 現状を確認して保持
 
